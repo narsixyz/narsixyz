@@ -9,7 +9,7 @@ Rust · Anchor · TypeScript · [narsi.xyz](https://narsi.xyz)
 - **[AutopsyLabs](https://www.autopsylabs.xyz/)** - Forensic intelligence platform for Solana. Decode transactions, trace fund flows, and detect scams in real time. _Live_
 - **[Shadow Atlas](https://shadow-atlas.narsi.xyz)** - Two-player territory-control game where moves stay hidden until reveal, powered by MagicBlock's TEE-backed Private Ephemeral Rollups. _Live_
 - **[Cultiva Finance](https://cultiva.narsi.xyz)** - Agricultural financing on Solana. Farm projects are tokenized as real-world assets that investors fund on-chain, with agent-assisted onboarding for farmers new to wallets. _Live_
-
+- **[Blockrealm](https://blockrealm.narsi.xyz)** - A home for small on-chain games on Solana, with MagicBlock keeping every move fast. Games live in a Lego-styled collection, starting with Shadow Atlas. _Live_
 ## Solana apps & tooling
 
 - **[Veil](https://github.com/narsixyz/Veil)** - Private SOL payments, shielded by zero-knowledge proofs.
@@ -23,6 +23,7 @@ Rust · Anchor · TypeScript · [narsi.xyz](https://narsi.xyz)
 - **[Audora](https://www.audora.xyz)** · [repo](https://github.com/narsixyz/audora) · 258★ - Remote audio/video recording platform. WebRTC signalling, media processing pipelines, multipart S3 uploads. Turborepo + Bun.
 - **[Glyphcast](https://glyphcast.audoralabs.com/)** · [repo](https://github.com/narsixyz/glyphcast) · 85★ - Browser-based ASCII studio. Turns images, GIFs, and video into ASCII animations; exports to PNG, video, React, ZIP frames, or plain text.
 - **[CoSketch](https://www.cosketch.xyz/)** · [repo](https://github.com/narsixyz/CoSketch) · 37★ - Real-time collaborative drawing. WebSockets, Postgres, Prisma, Turborepo.
+- **[Memtrace](https://memtrace-sigma.vercel.app)** - Understand Rust memory, visually. Step through small Rust examples and watch stack, heap and static memory change line by line.
 
 ---
 
